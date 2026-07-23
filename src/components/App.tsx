@@ -1,11 +1,18 @@
 import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import heroImg from './assets/hero.png'
-import './App.css'
+import reactLogo from '../assets/react.svg'
+import viteLogo from '../assets/vite.svg'
+import heroImg from '../assets/hero.png'
+import '../App.css'
+import Product from './Product'
+import Mailbox from './Mailbox'
+import Books from './Book'
+import Alert from './Alert'
+import Button from './Button'
+import UserMenu from './UserMenu'
 
 function App() {
   const [count, setCount] = useState(0)
+
 
   return (
     <>
@@ -115,6 +122,31 @@ function App() {
 
       <div className="ticks"></div>
       <section id="spacer"></section>
+      <Product name="Tacos With Lime"
+        imgUrl="https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg?w=640"
+        price={10.99}/>
+      <Product name="Fries and Burger"
+        imgUrl="https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg?w=640"
+        price={14.29}/>
+      <section id="spacer"></section>
+      <Mailbox username="Ivan" messages = {["abc","cde", "tretr"]}/>
+      <section id="spacer"></section>
+      <Books/>
+      <section id="spacer"></section>
+      <Alert />
+      <Alert type="success"  />
+      <Alert type="error" />
+      <section id="spacer"></section>
+      <section id="spacer"></section>
+      <Button variant="primary" text="Login" />
+      <Button variant="secondary" text="Follow" />
+      <Button text="Default" />
+      <section id="spacer"></section>
+      <section id="spacer"></section>
+      <div>
+        <UserMenu name="Bogdan"/>
+        <Button variant="primary" text="Login" />
+      </div>
     </>
   )
 }
